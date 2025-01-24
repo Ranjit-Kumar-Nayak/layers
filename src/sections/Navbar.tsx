@@ -11,9 +11,9 @@ const navLinks = [
 
 export default function Navbar() {
     return (
-        <section className="py-4">
-            <div className="container">
-                <div className="grid grid-cols-2 lg:grid-cols-3 border border-white/15 rounded-full p-2 px-4 bg-cyan-800/70 items-center md:pr-2">
+        <section className="py-4 lg:py-8">
+            <div className="container max-w-5xl">
+                <div className="grid grid-cols-2 lg:grid-cols-3 border border-white/15 rounded-full p-2 px-4 items-center md:pr-2">
                     <div>
                         <Image
                             src={logoImage}
@@ -21,7 +21,16 @@ export default function Navbar() {
                             className="h-9 md:h-auto w-auto"
                         />
                     </div>
-                    <div className="flex justify-end gap-2">
+                    <div className=" hidden lg:flex items-center justify-center ">
+                        <nav className="flex gap-6 font-medium">
+                            {navLinks.map((link) => (
+                                <a key={link.label} href={link.href}>
+                                    {link.label}
+                                </a>
+                            ))}
+                        </nav>
+                    </div>
+                    <div className="flex items-center justify-end gap-2">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             width="24"
@@ -38,8 +47,18 @@ export default function Navbar() {
                             <line x1="3" y1="6" x2="21" y2="6"></line>
                             <line x1="3" y1="18" x2="21" y2="18"></line>
                         </svg>
-                        <Button variant="secondary">Log in</Button>
-                        <Button variant="primary">Sign Up</Button>
+                        <Button
+                            variant="secondary"
+                            className="hidden  md:flex items-center"
+                        >
+                            Log in
+                        </Button>
+                        <Button
+                            variant="primary"
+                            className="hidden md:flex items-center"
+                        >
+                            Sign Up
+                        </Button>
                     </div>
                 </div>
             </div>
