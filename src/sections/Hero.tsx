@@ -24,7 +24,7 @@ export default function Hero() {
                         $7.5M seed round raised
                     </div>
                 </div>
-                <h1 className="text-6xl md:text-7xl font-medium text-center mt-6 bg-gradient-to-b from-cyan-400 to-purple-600 p-2 rounded-full ">
+                <h1 className="text-6xl md:text-7xl font-medium text-center mt-6  p-2 ">
                     Impactful design,created effortlessly{" "}
                 </h1>
                 <p className="text-center text-xl text-white/50 mt-8 max-w-2xl mx-auto">
@@ -32,13 +32,18 @@ export default function Hero() {
                     with an intuative interface thats keeps you in your creative
                     flow.
                 </p>
-                <form className="flex border border-white/15 rounded-full p-2 mt-8 max-w-lg mx-auto">
+                <form className="flex border border-white/15 rounded-full p-2 mt-8 max-w-lg mx-auto w-full">
                     <input
                         className="bg-transparent outline-none px-4 flex-1"
                         type="email"
                         placeholder="Enter Your Email"
                     />
-                    <Button variant="primary" size="sm" type="submit">
+                    <Button
+                        variant="primary"
+                        size="sm"
+                        type="submit"
+                        className="pr-4"
+                    >
                         Sign Up
                     </Button>
                 </form>
