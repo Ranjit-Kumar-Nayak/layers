@@ -80,7 +80,7 @@ export default function Features() {
                         <div className="aspect-video">
                             <p className="text-4xl font-extrabold text-white/20 text-center">
                                 We have acheived{" "}
-                                <span className="bg-gradient-to-r from-purple-400  to-pink-400 bg-clip-text bg-text-transparent mr-2">
+                                <span className="bg-gradient-to-r from-purple-400  to-pink-400 bg-clip-text text-transparent mr-2">
                                     incredible
                                 </span>
                                 growth this year
